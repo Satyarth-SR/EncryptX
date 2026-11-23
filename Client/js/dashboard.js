@@ -593,7 +593,7 @@ const sendMessage = async () => {
     try {
 
         const response = await fetch(
-            `http://localhost:4002/api/messages/${selectedConversationId}`,
+            `https://encryptx-server.onrender.com/api/messages/${selectedConversationId}`,
             {
                 method: "POST",
 
