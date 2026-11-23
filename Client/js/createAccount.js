@@ -1,3 +1,5 @@
+const BACKEND_URL = "https://encryptx-server.onrender.com";
+
 const form = document.getElementById("createAccountForm");
 
 const message = document.getElementById("message");
