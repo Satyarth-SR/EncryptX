@@ -1,3 +1,5 @@
+const BACKEND_URL = "https://encryptx-server.onrender.com";
+
 const chatlist = document.querySelector(".chat-list");
 // const chatItem = document.querySelectorAll(".chat-item");
 const chatWindow = document.querySelector(".chat-window");
