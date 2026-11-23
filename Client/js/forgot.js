@@ -1,4 +1,4 @@
-
+const BACKEND_URL = "https://encryptx-server.onrender.com";
 // =====================================
 // ENCRYPTX - FORGOT PASSWORD
 // =====================================
