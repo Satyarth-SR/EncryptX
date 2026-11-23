@@ -18,7 +18,10 @@ const server = http.createServer(app);
 // Initialize Socket.IO
 const io = new Server(server, {
     cors: {
-        origin: "http://127.0.0.1:5500",
+        origin: [
+            "http://127.0.0.1:5500",
+            "https://encryptx-ynm4.netlify.app/"
+        ],
         methods: ["GET", "POST"],
         credentials: true
     }
