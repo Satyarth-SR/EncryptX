@@ -4,7 +4,7 @@
 // =====================================
 
 // Backend URL
-const API_URL = "http://localhost:4002/api/auth";
+const API_URL = "https://encryptx-server.onrender.com/api/auth";
 
 // Get HTML elements
 const emailBox = document.getElementById("emailBox");
