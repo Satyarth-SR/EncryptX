@@ -1,3 +1,5 @@
+const BACKEND_URL = "https://encryptx-server.onrender.com";
+
 const loginForm = document.getElementById("loginForm");
 
 const message = document.getElementById("message");
