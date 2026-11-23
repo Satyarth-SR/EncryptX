@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EncryptX - Login / SignUP</title>
+    <link rel="stylesheet" href="./css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+        <div class="container">
+
+            <div class="info-container">
+                <div class="logo-box">
+                    <div class="logo"></div>
+                    <div class="app-name">
+                        <h3>EncryptX</h3>
+                        <span>Connect . Chat . Secure</span>
+                    </div>
+                </div>
+
+                <p class="info-1">Real-time Chat</p>
+                <span class="info-2">For a<span class="blue-txt"> Closer World</span></span>
+                <p class="info-3">
+                    Stay connected with your friends, family and team. Chat instantly, securely,, share files, and never
+                    miss a moment.
+                </p>
+
+                <p class="feature"><i class="fa-solid fa-shield"></i> Secure & Private</p>
+                <span class="feature-description">Your data, your control</span>
+                <p class="feature"><i class="fa-solid fa-share"></i> Share Files & Media</p>
+                <span class="feature-description">images, docs, videos, and more</span>
+                <p class="feature"><i class="fa-solid fa-share-nodes"></i> Connect With Your friends</p>
+                <span class="feature-description">Balances geniune interaction</span>
+
+            </div>
+
+            <div class="login-form">
+
+                <h2>Welcome Back</h2>
+                <p>Sign in to continue to your account</p>
+
+                <form id="loginForm" autocomplete="off">
+
+                <div class="icons">
+                    <div><i class="fa-solid fa-envelope"></i></div>
+                    <div><i class="fa-solid fa-lock"></i></div>
+                </div>
+
+                <div class="input-area">
+                    <!-- <i class="fa-solid fa-envelope"></i> -->
+                    <input type="email" id="email" placeholder="Enter Email" autocomplete="off" required>
+                    <!-- <i class="fa-solid fa-lock"></i> -->
+                    <input type="password" id="password" placeholder="Enter password" autocomplete="new-password" required>
+                    <!-- <i class="fa-solid fa-lock"></i> -->
+                </div>
+
+                <div class="forgot-password"><a href="forgot.html">Forgot Password?</a></div>
+
+                <p id="message"></p>
+
+                <button class="btn" type="submit">Login</button>
+
+                </form>
+
+                <p>or</p>
+                <button class="btn">Continue with Google</button>
+
+                <div class="account-creation">
+                    <p>Don't have an account?</p>
+                    <span><a href="createAccount.html">Create Account</a></span>
+                </div>
+
+            </div>
+
+        </div>
+        
+        <script src="./js/login.js"></script>
+</body>
+
+</html>

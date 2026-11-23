@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EncryptX - Forgot Password</title>
+    <link rel="stylesheet" href="./css/forgot.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo"></div>
+        <!-- email box -->
+        <div class="email-box" id="emailBox">
+            <p>Forgot Password</p>
+            <p>Don't worry! Enter your registered email and we'll send you an OTP.</p>
+            <input type="email" id="email" placeholder="Enter email" required>
+            <button class="btn" id="sendOtpBtn">Send OTP</button>
+            <p id="emailMessage"></p>
+        </div>
+        <!-- otp box -->
+        <div class="otp-box" id="otpBox">
+            <p>Verify OTP</p>
+            <p>We sent a 6 -digit OTP to your gmail.</p>
+            <div class="boxes">
+                <input type="text" maxlength="1" class="otp-input">
+                <input type="text" maxlength="1" class="otp-input">
+                <input type="text" maxlength="1" class="otp-input">
+                <input type="text" maxlength="1" class="otp-input">
+                <input type="text" maxlength="1" class="otp-input">
+                <input type="text" maxlength="1" class="otp-input">
+            </div>
+            <p id="timer">05:00</p>
+            <button class="btn" id="verifyOtpBtn">Verify</button>
+            <p>Didn't recieve it?</p>
+            <button class="btn" id="resendOtpBtn">Resend OTP</button>
+            <p id="otpMessage"></p>
+        </div>
+        <!-- password box -->
+        <div class="password-box" id="passwordBox">
+            <p>Create New Pasword</p>
+            <p>Enter your new password</p>
+            <input type="password" id="newPassword" placeholder="Enter new password" required>
+            <input type="password" id="confirmPassword" placeholder="Confirm new password" required>
+            <p>Password must contain:</p>
+            <pre>
+                ✓ 8 characters
+                ✓ One uppercase letter
+                ✓ One number
+            </pre>
+             <p id="passwordMessage"></p>
+            <button class="btn" id="confirmPasswordBtn">Confirm</button>
+        </div>
+        <!-- success box -->
+        <div class="success-box" id="successBox">
+            <h1>SUCCESS ✓</h1>
+            <h1>Password changed!</h1>
+            <button class="btn"><a href="login.html">Login</a></button>
+        </div>
+
+    </div>
+
+    <script src="./js/forgot.js"></script>
+</body>
+
+</html>
