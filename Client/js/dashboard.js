@@ -52,7 +52,7 @@ if (!token) {
 }
 
 // Connect using JWT authentication
-const socket = io("http://localhost:4002", {
+const socket = io("https://encryptx-server.onrender.com", {
     auth: {
         token: token
     }
