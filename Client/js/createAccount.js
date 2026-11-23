@@ -23,7 +23,7 @@ form.addEventListener("submit", async(event) => {
 
     try {
         const response = await fetch(
-            "http://localhost:4002/api/register",
+            "https://encryptx-server.onrender.com/api/register",
             {
                 method: "POST",
 
