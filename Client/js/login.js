@@ -21,7 +21,7 @@ loginForm.addEventListener("submit", async (event) => {
     try {
 
         const response = await fetch(
-            "http://localhost:4002/api/login",
+            "https://encryptx-server.onrender.com/api/login",
             {
                 method: "POST",
                 headers: {
