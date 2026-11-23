@@ -32,7 +32,7 @@ const chatMessages = document.getElementById("chatMessages");
 let selectedConversationId = null;
 
 // Backend API URL
-const API_URL = "http://localhost:4002/api/contacts";
+const API_URL = "https://encryptx-server.onrender.com/api/contacts";
 
 // Get login token from localStorage
 // const token = sessionStorage.getItem("token");
