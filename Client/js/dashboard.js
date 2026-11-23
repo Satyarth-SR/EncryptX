@@ -958,7 +958,7 @@ const loadProfile = async () => {
         }
 
         // Request logged-in user's details from backend
-        const response = await fetch("http://localhost:4002/api/me", {
+        const response = await fetch("https://encryptx-server.onrender.com/api/me", {
             method: "GET",
             headers: {
                 "Authorization": `Bearer ${token}`
