@@ -292,7 +292,7 @@ if (chatItems) {
 
             // Create or retrieve conversation
             const response = await fetch(
-                "http://localhost:4002/api/conversations",
+                "https://encryptx-server.onrender.com/api/conversations",
                 {
                     method: "POST",
 
