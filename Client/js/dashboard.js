@@ -106,7 +106,11 @@ socket.on("receiveMessage", (message) => {
         const currentDate = formatMessageDate(message.createdAt);
 
         // Find the last date separator
-        const lastDate = chatMessages.querySelector(".date:last-of-type");
+        const dateSeparators = chatMessages.querySelectorAll(".date");
+
+        const lastDate = dateSeparators.length > 0
+            ? dateSeparators[dateSeparators.length - 1]
+            : null;
 
         // Add date separator if the date has changed
         if (!lastDate || lastDate.textContent !== currentDate) {
@@ -625,7 +629,11 @@ const sendMessage = async () => {
         const message = data.data;
         const currentDate = formatMessageDate(message.createdAt);
 
-        const lastDate = chatMessages.querySelector(".date:last-of-type");
+        const dateSeparators = chatMessages.querySelectorAll(".date");
+
+        const lastDate = dateSeparators.length > 0
+            ? dateSeparators[dateSeparators.length - 1]
+            : null;
 
         if (!lastDate || lastDate.textContent !== currentDate) {
             const dateDiv = document.createElement("div");
