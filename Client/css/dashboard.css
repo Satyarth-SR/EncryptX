@@ -122,7 +122,7 @@ body {
 
 .chat-item {
     margin: 0.2rem 0.5rem;
-    border: 2px solid white;
+    border: 2px solid #555;
     border-radius: 20px;
     display: flex;
     position: relative;
@@ -132,7 +132,7 @@ body {
     height: 3rem;
     width: 3rem;
     border-radius: 50%;
-    border: 1px solid white;
+    border: 2px solid #555;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -186,7 +186,7 @@ body {
 
 .chat-window-header {
     height: 5rem;
-    border: 2px solid white;
+    border: 2px solid #555;
     border-radius: 20px;
     display: flex;
     padding: 0.5rem;
@@ -274,7 +274,7 @@ body {
     height: 3.5rem;
     width: 95%;
     color: whitesmoke;
-    border: 1px solid white;
+    border: 2px solid #555;
     padding: 0 1rem;
     border-radius: 30px;
     background-color: rgba(255, 255, 255, 0.1);
