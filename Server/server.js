@@ -89,7 +89,7 @@ app.use(cors({
     "http://localhost:5500",
     "https://encryptx-ynm4.netlify.app" 
     ],
-     methods: ["GET", "POST"],
+     methods: ["GET", "POST", "DELETE"],
     credentials: true
 }));
 
