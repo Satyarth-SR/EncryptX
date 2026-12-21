@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>EncryptX - Dashboard</title>
+    <link rel="stylesheet" href="./css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="userlist">
+            <div class="logo"></div>
+            <div class="box" data-view="chats"><i class="fa-solid fa-message"></i> Chats</div>
+            <div class="box" data-view="contacts"><i class="fa-solid fa-address-book"></i> Contacts</div>
+            <div class="box" data-view="profile"><i class="fa-solid fa-circle-user"></i> Profile</div>
+            <div class="box logout-btn"><i class="fa-solid fa-right-from-bracket"></i> LogOut</div>
+        </div>
+
+        <div class="chat-section">
+
+            <div class="chat-list">
+
+                <div class="chat-list-header">
+                    <p>EncryptX</p>
+                    <i class="fa-solid fa-bars" id="menuBtn"></i>
+                </div>
+
+                <!-- <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Enter name">
+                </div> -->
+
+                <div class="chat-items" id="chatItems">
+                    <!-- Remove your dummy chat items from here -->
+                    <!-- Friends will be loaded dynamically -->
+                </div>
+            </div>
+
+            <div class="chat-window">
+
+                <div class="chat-window-header">
+                    <i class="fa-solid fa-chevron-left"></i>
+                    <div class="profile" id="selectedFriendProfile">A</div>
+                    <h3 id="selectedFriendName">A</h3>
+                </div>
+
+                <div class="chat-window-msg" id="chatMessages">
+                    <div class="date">Today</div>
+
+                </div>
+
+                <div class="chat-window-input">
+                    <input type="text" id="messageInput" placeholder="Type a message................">
+                    <i class="fa-solid fa-paper-plane" id="sendMessageBtn"></i>
+                </div>
+            </div>
+
+
+            <!-- Contacts Page -->
+            <div class="page-view contacts-page" id="contactsPage">
+
+                <div class="page-header">
+                    <i class="fa-solid fa-arrow-left back-page"></i>
+                    <h2>Contacts</h2>
+                </div>
+
+                <div class="page-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="contactSearch" placeholder="Search contacts...">
+                </div>
+
+                <div class="contacts-grid" id="contactResults">
+                    <p>Loading contacts...</p>
+                </div>
+
+            </div>
+
+            <!-- Profile Page -->
+            <div class="page-view profile-page" id="profilePage">
+
+                <div class="page-header">
+                    <i class="fa-solid fa-arrow-left back-page"></i>
+                    <h2>My Profile</h2>
+                </div>
+
+                <div class="profile-card">
+
+                    <img id="profileImage" class="google-profile-image"
+                        src="https://www.gravatar.com/avatar/?d=mp&s=200" alt="Profile picture">
+
+                    <h2 id="profileName">Your Name</h2>
+                    <p id="profileEmail">your.email@example.com</p>
+
+                    <div class="profile-detail">
+                        <i class="fa-solid fa-user"></i>
+                        <div>
+                            <span>Full Name</span>
+                            <p id="detailName">Your Name</p>
+                        </div>
+                    </div>
+
+                    <div class="profile-detail">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <span>Email Address</span>
+                            <p id="detailEmail">your.email@example.com</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <!-- Socket.IO client library -->
+    <!-- <script src="http://localhost:4002/socket.io/socket.io.js"></script> -->
+     <!-- <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script> -->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.8.1/socket.io.min.js"></script>
+
+    <script src="./js/dashboard.js"></script>
+
+</body>
+
+</html>
